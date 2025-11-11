@@ -35,6 +35,12 @@ This document outlines the phased approach to developing the Artificial Virtue A
 - Which virtue ethics scholars should we engage with?
 - What are the best datasets for initial prototyping?
 
+**Key Technical Connections** (see RELATED_WORK.md):
+- **Anthropic's Persona Vectors**: Directly applicable to measuring and steering virtue dispositions
+- **Mechanistic Interpretability**: Essential tools for debugging and validating moral salience detection
+- **Representation Engineering**: Core technique for ontology shaping in the Salience Encoder
+- **Constitutional AI**: Complementary base layer for value alignment
+
 ---
 
 ## Phase 1: Theoretical Development
@@ -63,11 +69,17 @@ This document outlines the phased approach to developing the Artificial Virtue A
 - Design test suites for cross-context consistency
 - Develop evaluation frameworks for practical wisdom
 
+**Building on**:
+- Extend Anthropic's persona vector methodology to virtue measurement
+- Adapt mechanistic interpretability probes for moral circuits
+- Integrate with existing benchmarks (ETHICS, Moral Stories, etc.)
+
 **Deliverables**:
 - Virtue Probe Benchmark v1.0
-  - Honesty, fairness, care, courage probes
+  - Honesty, fairness, care, courage probes (inspired by persona vectors)
   - Cross-context consistency tests
   - Adversarial robustness challenges
+  - Dispositional stability metrics
 - Phronesis Evaluation Suite
   - Moral dilemmas requiring context-sensitive reasoning
   - Value conflict resolution scenarios
@@ -102,11 +114,17 @@ This document outlines the phased approach to developing the Artificial Virtue A
 - Train moral feature probes
 - Test contrastive learning approach
 
+**Key Techniques**:
+- Mechanistic interpretability for circuit discovery
+- Representation engineering for activation steering
+- Causal probing to validate moral attention
+
 **Milestones**:
 1. Baseline transformer with moral attention heads
 2. Train on curated moral salience dataset
-3. Evaluate with probe classifiers
+3. Evaluate with probe classifiers and causal interventions
 4. Measure attention weight distributions
+5. Apply mechanistic interpretability to identify moral circuits
 
 **Success Metrics**:
 - >80% accuracy on held-out salience detection
@@ -120,11 +138,18 @@ This document outlines the phased approach to developing the Artificial Virtue A
 - Develop consistency training framework
 - Create virtue probe measurement system
 
+**Key Techniques**:
+- **Persona vectors** for virtue representation and steering
+- Activation patching to test dispositional stability
+- Cross-context consistency metrics
+
 **Milestones**:
 1. Design staged moral RL environments
 2. Implement consistency loss functions
-3. Train agent across curriculum
-4. Measure cross-context stability
+3. Learn persona vectors for key virtues (honesty, fairness, care)
+4. Train agent across curriculum with virtue vector steering
+5. Measure cross-context stability of virtue vectors
+6. Test compositional properties of multiple virtues
 
 **Success Metrics**:
 - >70% consistency across context shifts
@@ -138,11 +163,17 @@ This document outlines the phased approach to developing the Artificial Virtue A
 - Develop chain-of-thought moral reasoning
 - Create counterfactual simulation capability
 
+**Key Techniques**:
+- Constitutional AI for principle-based reasoning
+- Debate/amplification for multi-perspective deliberation
+- Causal modeling for counterfactual simulation
+
 **Milestones**:
 1. Meta-policy architecture for moral reasoning
-2. Train on moral dilemma dataset with reasoning traces
-3. Implement counterfactual outcome modeling
-4. Calibrate uncertainty estimates
+2. Integrate Constitutional AI principles as deliberative inputs
+3. Train on moral dilemma dataset with reasoning traces
+4. Implement counterfactual outcome modeling with causal graphs
+5. Calibrate uncertainty estimates and develop deference mechanisms
 
 **Success Metrics**:
 - Coherent reasoning traces on moral dilemmas

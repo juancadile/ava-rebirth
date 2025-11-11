@@ -62,8 +62,9 @@ AVA synthesizes:
 - **Naturalized epistemology**: Empirically-grounded account of moral development
 - **Cognitive science**: Attention, salience, and categorization as basis for ethical judgment
 - **Developmental psychology**: Structured learning environments shape competence
+- **Modern ML techniques**: Persona vectors, mechanistic interpretability, representation engineering
 
-See [PHILOSOPHY.md](./PHILOSOPHY.md) for detailed philosophical grounding.
+See [PHILOSOPHY.md](./PHILOSOPHY.md) for detailed philosophical grounding and [RELATED_WORK.md](./RELATED_WORK.md) for connections to contemporary ML research.
 
 ---
 
@@ -99,6 +100,7 @@ ava-rebirth/
 ├── README.md              # This file
 ├── ARCHITECTURE.md        # Technical architecture details
 ├── PHILOSOPHY.md          # Philosophical foundations
+├── RELATED_WORK.md        # Connections to contemporary ML research
 ├── ROADMAP.md            # Research and development roadmap
 ├── docs/                 # Extended documentation
 ├── research/             # Papers, notes, literature review
